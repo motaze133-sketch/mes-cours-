@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-06-26T12:14:40.175Z",
+  "kpis": {
+    "totalPatients": 1051,
+    "active": 4,
+    "avgRating": "4.58",
+    "totalDoctors": 6
+  },
+  "bySpecialty": [
+    {
+      "label": "Cardiologie",
+      "value": 142,
+      "pct": 46.557377049180324
+    },
+    {
+      "label": "Pédiatrie",
+      "value": 210,
+      "pct": 68.85245901639344
+    },
+    {
+      "label": "Gynécologie",
+      "value": 178,
+      "pct": 58.36065573770492
+    },
+    {
+      "label": "Chirurgie",
+      "value": 96,
+      "pct": 31.475409836065577
+    },
+    {
+      "label": "Radiologie",
+      "value": 120,
+      "pct": 39.34426229508197
+    },
+    {
+      "label": "Médecine générale",
+      "value": 305,
+      "pct": 100
+    }
+  ],
+  "monthly": [
+    {
+      "m": "Jan",
+      "v": 62
+    },
+    {
+      "m": "Fév",
+      "v": 74
+    },
+    {
+      "m": "Mar",
+      "v": 81
+    },
+    {
+      "m": "Avr",
+      "v": 70
+    },
+    {
+      "m": "Mai",
+      "v": 92
+    },
+    {
+      "m": "Juin",
+      "v": 105
+    }
+  ],
+  "doctors": [
+    {
+      "id": "d1",
+      "name": "Dr. Awa Mballa",
+      "specialty": "Cardiologie",
+      "email": "a.mballa@mboa.cm",
+      "patients": 142,
+      "rating": 4.8,
+      "status": "Actif"
+    },
+    {
+      "id": "d2",
+      "name": "Dr. Jean Nkoa",
+      "specialty": "Pédiatrie",
+      "email": "j.nkoa@mboa.cm",
+      "patients": 210,
+      "rating": 4.6,
+      "status": "Actif"
+    },
+    {
+      "id": "d3",
+      "name": "Dr. Léa Fotso",
+      "specialty": "Gynécologie",
+      "email": "l.fotso@mboa.cm",
+      "patients": 178,
+      "rating": 4.9,
+      "status": "Actif"
+    },
+    {
+      "id": "d4",
+      "name": "Dr. Samuel Eto'a",
+      "specialty": "Chirurgie",
+      "email": "s.etoa@mboa.cm",
+      "patients": 96,
+      "rating": 4.4,
+      "status": "Congé"
+    },
+    {
+      "id": "d5",
+      "name": "Dr. Marie Ngo Bell",
+      "specialty": "Radiologie",
+      "email": "m.ngobell@mboa.cm",
+      "patients": 120,
+      "rating": 4.5,
+      "status": "Actif"
+    },
+    {
+      "id": "d6",
+      "name": "Dr. Paul Atangana",
+      "specialty": "Médecine générale",
+      "email": "p.atangana@mboa.cm",
+      "patients": 305,
+      "rating": 4.3,
+      "status": "Inactif"
+    }
+  ]
+}
