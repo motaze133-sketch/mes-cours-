@@ -1,0 +1,49 @@
+# Secrets et configurations locales
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.ovpn
+id_rsa*
+id_ed25519*
+
+# Dépendances et builds
+node_modules/
+.next/
+dist/
+build/
+out/
+__pycache__/
+*.pyc
+.vs/
+bin/
+obj/
+
+# Fichiers système et temporaires
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+*.bak
+*.dwl
+*.dwl2
+~$*
+
+# Médias lourds, archives et machines virtuelles
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.vmem
+*.vmss
+*.sav
+*.exe
+*.msi
+*.dll
+*.apk
+*.daa
