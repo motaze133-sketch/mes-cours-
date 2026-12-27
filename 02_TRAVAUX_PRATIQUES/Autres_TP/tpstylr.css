@@ -1,0 +1,40 @@
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    color: white;
+
+}
+.box{
+    background: darkblue;
+    padding: 30px;
+    border-radius: 20px;
+   
+}
+
+
+.float-btn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+}
+.cols{
+    display: flex;
+    gap: 20px;
+}
+.col{
+    flex: 1;
+    padding: 20px;
+    background: lightgray;
+}
+@media(max-width:600px){
+    .cols{
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    position: relative;
+    width: 380px;
+    height: 420px;
+    background: wheat;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.container::before{
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 380px;
+    height: 420px;
+    background: linear-gradient(0deg,transparent,
+     green,green);
+     transform-origin: bottom right;
+     animation: animate 4s linear infinite;
+}
+
+.container::after{
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 380px;
+    height: 420px;
+    background: linear-gradient(0deg,transparent,
+     gold,gold);
+     transform-origin: bottom right;
+     animation: animate 4s linear infinite;
+     animation-delay: 2s;
+}
+@keyframes animate{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.form{
+    position: absolute;
+    inset: 3px;
+    border-radius: 20px;
+    background: whitesmoke;
+    z-index: 10;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+}
+.form h2{
+    text-align: center;
+    letter-spacing: 0.1cm;
+    color: green;
+}
+@keyframes glissement-h2{
+    0%{
+        transform: translateX(-100%);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}
+.inputBox{
+    position: relative;
+    width: 300px;
+    margin-top: 30px;
+}
+.inputBox input{
+    width: 300px;
+    padding: 15px ;
+    background-color: whitesmoke;
+    border-color: green;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    border-radius: 20px;
+}
+.button{
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+
+}
+.envoyer{
+    width: 50%;
+padding: 15px;
+background-color: transparent;
+border-radius: 25px;
+color: black;
+padding-right: 25px;
+align-items: center;
+border-color: green;
+}
+.Annuler{
+    width: 50%;
+padding: 15px;
+background-color: transparent;
+border-radius: 25px;
+color: black;
+padding-right: 25px;
+align-items: center;
+border-color: green;
+}
+
