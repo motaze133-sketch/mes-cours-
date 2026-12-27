@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire</title>
+</head>
+<body>
+    <form >
+        <fieldset >
+         <legend>inscription</legend>
+         <label for="nom">nom:</label><input type="text" name="nom" id="nom" minlength="6" required> <br><br>
+         <label for="prenom">prenom:</label><input type="text" name="prenom" id="prenom" minlength="6" required> <br><br>
+         <label for="email">email:</label> <input type="email" name="email" id="email"  minlength="6" required> <br><br>
+         <label for="Password">Mot de passe:</label><input type="password"  minlength="8" required>  <br><br>
+        
+         <p>Choisissez votre genre:</p>
+         <select name="liste" id="liste">
+             <option value="">Genre</option>
+            <option value="n">Homme</option>
+             <option value="n">Femme</option>
+              <option value="n">Autre</option>
+           </select><br><br>
+           <p>Saisissez votre date de naissance</p> <br>
+           <label for="date">Date</label><input type="date"><br><br>
+           <button type="submit">envoyer</button>&nbsp;&nbsp;<button type="reset">Annuler</button>
+        </fieldset>
+    </form>
+    
+</body>
+</html>
