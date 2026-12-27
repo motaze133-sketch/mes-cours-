@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: Arial, Helvetica, sans-serif, 
+}
+
+body {
+    background-color: white;
+}
+
+header {
+    padding: 20px 8%;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    background-color: rgb(218, 151, 151);
+    border-radius: 15px;
+    height: 45px;
+    width: 1350px;
+    margin-left: 15px;
+    margin-top: 10px;
+    margin-right: 15px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.logo-div {
+    width: 30%;
+   
+}
+.logo span {
+    color:   rgb(179, 25, 25);
+}
+ul {
+    display: flex;
+    justify-content: center;
+    width: 40%;
+    list-style: none;
+}
+ul li {
+    padding: 10px 25px;
+}
+
+ul li a {
+text-decoration: none;
+color: #1d1515;
+transition: 0.3s;
+font-size: 14px;
+height: 40px;
+}
+
+ul li a:hover {
+    background-color:   rgb(179, 25, 25);
+    padding: 15px;
+    color: black;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.home-section{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.home-section .left {
+    position: relative;
+    height: 500px;
+    width: 900px;
+}
+.home-section .left img{
+    position: absolute; 
+    object-fit: cover;
+    border: 8px solid   rgb(179, 25, 25);
+    box-shadow: 5px 5px 30px rgba(0,0,0,0.1);
+    border-radius: 20px;
+}
+
+.home-section .left-image-1{
+    width: 650px;
+    height: 500px;
+    transition: 0.5s;
+}
+.home-section .left-image-1:hover{
+    transform: scale(1.1) rotate(8deg);
+}
+
+.home-section .left-image-2{
+    width: 600px;
+    height: 350px;
+    top: 150px;
+    left: 250px;
+    transition: 0.5s;
+    margin-right: 40px;
+}
+.home-section .left-image-2:hover{
+    transform: scale(1.1) rotate(-8deg);
+}
+
+.txt{
+    overflow-wrap: break-word;
+    height: 250px;
+}
+.right .text-right{
+    color: rgb(179, 25, 25);
+    font-weight: bold;
+}
+
+.right h1{
+    margin: 20px 0px;
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 50px;
+}
+.right p{
+    margin-bottom: 05px;
+    color: black;
+    width: 70%;
+    font-size: 16px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(179, 25, 25);
+}
