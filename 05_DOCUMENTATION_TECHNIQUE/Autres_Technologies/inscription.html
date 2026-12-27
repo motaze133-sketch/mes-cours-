@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>s'inscrire</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <header>
+            <div class="logo">
+               <h1>Cazimut <span class="red">...</span></h1>  
+            </div>
+            <ul>
+                  <li><a href="index.html"> Accueil</a></li>
+                  <li><a href="inscription.html"> Inscription</a></li>
+                  <li><a href="menu.html">Menu</a></li>
+                  <li><a href="contact.html"> Contact</a></li>
+            </ul>
+    </header>
+        
+    <section class="formulaire">
+        <div class="form">
+        <h1>S'inscrire</h1>
+        <article class="info">
+              <div class="inputBox">
+                 <input type="text" placeholder="NOM:"  minlength="6" required>
+           </div>
+           
+            <div class="inputBox">
+                 <input type="text" placeholder="PRENOM:"  minlength="6" required>
+           </div>
+             <div class="inputBox">
+                 <input type="email" placeholder="E.mail"  minlength="6" required>
+           </div> 
+           <br>
+           <hr>
+            <label for="nutrition">Niveau:</label>
+            <select name="niveau" id="niveau">
+                <option value="niveau">niveau...</option>
+                <option value="niveau 1">Niveau 1</option>
+                <option value="niveau 2">Niveau 2</option>
+                <option value="licence">Licence</option>
+                <option value="master">Master</option>
+            </select><br><br>
+            <label for="formation">Formation:</label>
+            <select name="filiere" id="filiere">
+                <option value="formation...">formation...</option>
+                <option value="management">Management</option>
+                <option value="education">Education</option>
+                <option value="business et finance">Business et finance</option>
+                <option value="gestion">Gestion</option>
+                <option value="carrieres juridiques">Carrieres juridiques</option>
+                <option value="genie civil">Genie civil</option>
+                <option value="sante">Sante</option>
+                <option value="genie informatique">Genie informatique</option>
+            </select>
+        </article>
+        <article class="txt">
+            <p>Des alergies?</p>
+            <textarea name="desc" id="desc" placeholder="Decrivez vos alergies..."></textarea>
+        </article>
+        <div class="button">
+              <button type="submit" class="envoyer"> <a href="menu.html">OK</a></button>
+              <button type="reset" class="Annuler">Annuler</button>
+           </div> 
+        </div>   
+
+    </section>
+
+
+
+
+   
+</body>
+</html>
