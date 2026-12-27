@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "K45fbzQUI0k=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\KTECH SOLUTION\\Desktop\\TP2 VB.NET\\GestionBibliotheque\\GestionBibliotheque\\GestionBibliotheque.vbproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Échec de la récupération des informations sur 'MySql.Data' à partir de la source distante 'https://www.nuget.org/api/v2/FindPackagesById()?id='MySql.Data'&semVerLevel=2.0.0'.\r\n  Une erreur s'est produite lors de l'envoi de la demande.\r\n  Le nom distant n'a pas pu être résolu: 'www.nuget.org'",
+      "projectPath": "C:\\Users\\KTECH SOLUTION\\Desktop\\TP2 VB.NET\\GestionBibliotheque\\GestionBibliotheque\\GestionBibliotheque.vbproj",
+      "filePath": "C:\\Users\\KTECH SOLUTION\\Desktop\\TP2 VB.NET\\GestionBibliotheque\\GestionBibliotheque\\GestionBibliotheque.vbproj",
+      "targetGraphs": []
+    }
+  ]
+}

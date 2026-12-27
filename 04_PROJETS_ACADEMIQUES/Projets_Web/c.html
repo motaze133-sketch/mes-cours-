@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beverly Shop Yaoundé — shopping Booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="c.css" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__bar">
+            <a class="logo" href="#">Beverly Shop Yaoundé</a>
+            <nav class="nav">
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#">Book now</a>
+                <a href="#reservation" class="btn btn--primary">Book your dressing</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__grid">
+            <div class="hero__content">
+                <h1>Chaussure</h1>
+                <p>Cool, seasonal dressing, lending service, and an intimate atmosphere in the heart of Yaoundé.</p>
+                <a href="#reservation" class="btn btn--primary">Reserve now</a>
+            </div>
+            <div class="hero__image">
+                <img src="img-c/img-c (2).jpeg" alt="Signature dish" />
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="section section--light">
+        <div class="container">
+            <h2>Our goods</h2>
+            <div class="cards">
+                <article class="card">
+                    <img src="img-c/img-c (1).jpeg" alt="Dress" />
+                    <div class="card__body">
+                        <h3>Tenis</h3>
+                        <span class="price">16,500 XCFA</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img-c/img-c (3).jpeg" alt="Dress1" />
+                    <div class="card__body">
+                        <h3>Talon bas</h3>
+                        <span class="price">17,000 XCFA</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img-c/img-c (4).jpeg" alt="Dress2" />
+                    <div class="card__body">
+                        <h3>Tenis</h3>
+                        <span class="price">15,800 XCFA</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img-c/img-c (5).jpeg" alt="Dress2" />
+                    <div class="card__body">
+                        <h3>Tenis Convers</h3>
+                        <span class="price">25,800 XCFA</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img-c/img-c (8).jpeg" alt="Dress2" />
+                    <div class="card__body">
+                        <h3>Talon haut</h3>
+                        <span class="price">25,900 XCFA</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="img-c/img-c (7).jpeg" alt="Dress2" />
+                    <div class="card__body">
+                        <h3>Talon classe</h3>
+                        <span class="price">35,800 XCFA</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="section section--accent">
+        <div class="container">
+            <h2>Book a Outfit</h2>
+            <form id="reservationForm" class="form" novalidate>
+                <div class="form__grid">
+                    <div class="form__field">
+                        <label for="name">Full name</label>
+                        <input id="name" name="name" type="text" placeholder="Your name" required />
+                        <small class="error"></small>
+                    </div>
+                    <div class="form__field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                        <small class="error"></small>
+                    </div>
+                    <div class="form__field">
+                        <label for="phone">Phone</label>
+                        <input id="phone" name="phone" type="tel" placeholder="+237 6XX XXX XXX" required />
+                        <small class="error"></small>
+                    </div>
+                    <div class="form__field">
+                        <label for="date">Date</label>
+                        <input id="date" name="date" type="date" required />
+                        <small class="error"></small>
+                    </div>
+                    <div class="form__field">
+                        <label for="time">Time</label>
+                        <input id="time" name="time" type="time" min="17:00" max="22:30" required />
+                        <small class="error"></small>
+                    </div>
+                    <div class="form__field">
+                        <label for="guests">Qte</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5</option>
+                            <option>6</option>
+                            <option>7</option>
+                            <option>8</option>
+                        </select>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form__field form__field--full">
+                        <label for="notes">Notes (optional)</label>
+                        <textarea id="notes" name="notes" rows="4"
+                            placeholder="Allergies, seating preferences…"></textarea>
+                    </div><br>
+                </div>
+                <button class="btn btn--primary" type="submit">Confirm reservation</button>
+                <p id="formMessage" class="form__message" role="status" aria-live="polite">A great experience </p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div>
+                <a class="logo" href="#">Beverly Shop Yaoundé</a>
+                <p>Sustainable. Simple. Yours.</p>
+            </div>
+            <div>
+                <p><strong>Address:</strong> Oyogmambang, Yaoundé</p>
+                <p><strong>Email:</strong> hello@maisonyaounde.com</p>
+                <p><strong>Phone:</strong> +237 6XX XXX XXX</p>
+            </div>
+            <div class="footer__legal">
+                <p>© <span id="year"></span> Beverly Shop Yaoundé. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="c.js"></script>
+</body>
+
+</html>
